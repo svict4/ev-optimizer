@@ -6,7 +6,9 @@ on the reference install; configurable).
 
 Read SPEC.md before making design changes. It contains the full control logic,
 decision maths, API integration details, and failure-mode analysis. This file
-is the operational summary.
+is the operational summary. Prior-art research (evcc, Predbat, EMHASS, Home
+Assistant EV projects, FoxESS local control, Tesla integrations, trip energy)
+is in docs/research/ — check it before researching those again.
 
 ## The one-sentence model
 
